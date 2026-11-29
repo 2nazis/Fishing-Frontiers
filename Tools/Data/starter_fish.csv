@@ -1,0 +1,7 @@
+species,rarity,min_kg,max_kg,chance,base_coins
+Clownfish,Common,0.2,0.8,34,10
+Blue Tang,Common,0.4,1.3,28,12
+Reef Snapper,Uncommon,1.2,4.0,20,20
+Sand Ray,Uncommon,4,14,12,26
+Golden Koi,Rare,3,12,5,55
+Crystal Shark,Legendary,28,75,1,150

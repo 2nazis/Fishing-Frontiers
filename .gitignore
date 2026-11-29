@@ -1,0 +1,17 @@
+# Local third-party reference packs
+/LIH.FOLK.VAULT.V2.FULL/
+/Resources/Imports/
+/Resources/Extracted/
+
+# Local tool state and credentials
+/.agents/
+/.codex/
+/.aws/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+
+# Blender autosave backups
+*.blend[0-9]*

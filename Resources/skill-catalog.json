@@ -1,0 +1,1988 @@
+[
+ {
+  "name": "agent-hygiene",
+  "topic": "AI Agents & Orchestration",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/agent-hygiene/SKILL.md"
+ },
+ {
+  "name": "agentic-jujutsu",
+  "topic": "AI Agents & Orchestration",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/agentic-jujutsu/SKILL.md"
+ },
+ {
+  "name": "agentic-orchestration",
+  "topic": "AI Agents & Orchestration",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/agentic-orchestration/SKILL.md"
+ },
+ {
+  "name": "ai-architect-review",
+  "topic": "AI Agents & Orchestration",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/ai-architect-review/SKILL.md"
+ },
+ {
+  "name": "hive-mind-advanced",
+  "topic": "AI Agents & Orchestration",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/hive-mind-advanced/SKILL.md"
+ },
+ {
+  "name": "memory-prune",
+  "topic": "AI Agents & Orchestration",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/memory-prune/SKILL.md"
+ },
+ {
+  "name": "model-routing",
+  "topic": "AI Agents & Orchestration",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/model-routing/SKILL.md"
+ },
+ {
+  "name": "nextjs-agent-team",
+  "topic": "AI Agents & Orchestration",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/nextjs-agent-team/SKILL.md"
+ },
+ {
+  "name": "opus-extended-thinking",
+  "topic": "AI Agents & Orchestration",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/opus-extended-thinking/SKILL.md"
+ },
+ {
+  "name": "pair-programming",
+  "topic": "AI Agents & Orchestration",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/pair-programming/SKILL.md"
+ },
+ {
+  "name": "reasoningbank-agentdb",
+  "topic": "AI Agents & Orchestration",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/reasoningbank-agentdb/SKILL.md"
+ },
+ {
+  "name": "reasoningbank-intelligence",
+  "topic": "AI Agents & Orchestration",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/reasoningbank-intelligence/SKILL.md"
+ },
+ {
+  "name": "sparc-methodology",
+  "topic": "AI Agents & Orchestration",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/sparc-methodology/SKILL.md"
+ },
+ {
+  "name": "stream-chain",
+  "topic": "AI Agents & Orchestration",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/stream-chain/SKILL.md"
+ },
+ {
+  "name": "swarm-advanced",
+  "topic": "AI Agents & Orchestration",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/swarm-advanced/SKILL.md"
+ },
+ {
+  "name": "swarm-orchestration",
+  "topic": "AI Agents & Orchestration",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/swarm-orchestration/SKILL.md"
+ },
+ {
+  "name": "v-swarm",
+  "topic": "AI Agents & Orchestration",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/v-swarm/SKILL.md"
+ },
+ {
+  "name": "claude-sdk",
+  "topic": "AI Frameworks, MCP & SDKs",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/claude-sdk/SKILL.md"
+ },
+ {
+  "name": "langgraph-patterns",
+  "topic": "AI Frameworks, MCP & SDKs",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/langgraph-patterns/SKILL.md"
+ },
+ {
+  "name": "mcp-2025-patterns",
+  "topic": "AI Frameworks, MCP & SDKs",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/mcp-2025-patterns/SKILL.md"
+ },
+ {
+  "name": "mcp-architecture",
+  "topic": "AI Frameworks, MCP & SDKs",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/mcp-architecture/SKILL.md"
+ },
+ {
+  "name": "mcp-builder",
+  "topic": "AI Frameworks, MCP & SDKs",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/anthropic/mcp-builder/SKILL.md"
+ },
+ {
+  "name": "openai-agentkit",
+  "topic": "AI Frameworks, MCP & SDKs",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/openai-agentkit/SKILL.md"
+ },
+ {
+  "name": "oracle-adk",
+  "topic": "AI Frameworks, MCP & SDKs",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/oracle-adk/SKILL.md"
+ },
+ {
+  "name": "oracle-agent-spec",
+  "topic": "AI Frameworks, MCP & SDKs",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/oracle-agent-spec/SKILL.md"
+ },
+ {
+  "name": "partner-anthropic",
+  "topic": "AI Frameworks, MCP & SDKs",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/partner-anthropic/SKILL.md"
+ },
+ {
+  "name": "partner-arrow",
+  "topic": "AI Frameworks, MCP & SDKs",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/partner-arrow/SKILL.md"
+ },
+ {
+  "name": "partner-google",
+  "topic": "AI Frameworks, MCP & SDKs",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/partner-google/SKILL.md"
+ },
+ {
+  "name": "partner-nvidia",
+  "topic": "AI Frameworks, MCP & SDKs",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/partner-nvidia/SKILL.md"
+ },
+ {
+  "name": "partner-vercel",
+  "topic": "AI Frameworks, MCP & SDKs",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/partner-vercel/SKILL.md"
+ },
+ {
+  "name": "ai-architecture",
+  "topic": "Oracle & Cloud",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/ai-architecture/SKILL.md"
+ },
+ {
+  "name": "oci-drawio-icon-native",
+  "topic": "Oracle & Cloud",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/oci-drawio-icon-native/SKILL.md"
+ },
+ {
+  "name": "oci-services-expert",
+  "topic": "Oracle & Cloud",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/oci-services-expert/SKILL.md"
+ },
+ {
+  "name": "oracle-ai-architect",
+  "topic": "Oracle & Cloud",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/oracle-ai-architect/SKILL.md"
+ },
+ {
+  "name": "oracle-confidentiality",
+  "topic": "Oracle & Cloud",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/oracle-confidentiality/SKILL.md"
+ },
+ {
+  "name": "oracle-database-expert",
+  "topic": "Oracle & Cloud",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/oracle-database-expert/SKILL.md"
+ },
+ {
+  "name": "oracle-solution-design",
+  "topic": "Oracle & Cloud",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/oracle-solution-design/SKILL.md"
+ },
+ {
+  "name": "si",
+  "topic": "Oracle & Cloud",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/si/SKILL.md"
+ },
+ {
+  "name": "animejs",
+  "topic": "Web, Frontend & Animation",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/animejs/SKILL.md"
+ },
+ {
+  "name": "css-animations",
+  "topic": "Web, Frontend & Animation",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/css-animations/SKILL.md"
+ },
+ {
+  "name": "defuddle",
+  "topic": "Web, Frontend & Animation",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/defuddle/SKILL.md"
+ },
+ {
+  "name": "framer-expert",
+  "topic": "Web, Frontend & Animation",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/framer-expert/SKILL.md"
+ },
+ {
+  "name": "gsap",
+  "topic": "Web, Frontend & Animation",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/gsap/SKILL.md"
+ },
+ {
+  "name": "lottie",
+  "topic": "Web, Frontend & Animation",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/lottie/SKILL.md"
+ },
+ {
+  "name": "nextjs-expert",
+  "topic": "Web, Frontend & Animation",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/nextjs-expert/SKILL.md"
+ },
+ {
+  "name": "nextjs-react-expert",
+  "topic": "Web, Frontend & Animation",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/nextjs-react-expert/SKILL.md"
+ },
+ {
+  "name": "nextjs-upgrade-assistant",
+  "topic": "Web, Frontend & Animation",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/nextjs-upgrade-assistant/SKILL.md"
+ },
+ {
+  "name": "tailwind",
+  "topic": "Web, Frontend & Animation",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/tailwind/SKILL.md"
+ },
+ {
+  "name": "three",
+  "topic": "Web, Frontend & Animation",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/three/SKILL.md"
+ },
+ {
+  "name": "ui-ux-design-expert",
+  "topic": "Web, Frontend & Animation",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/ui-ux-design-expert/SKILL.md"
+ },
+ {
+  "name": "waapi",
+  "topic": "Web, Frontend & Animation",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/waapi/SKILL.md"
+ },
+ {
+  "name": "web-design-expert",
+  "topic": "Web, Frontend & Animation",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/web-design-expert/SKILL.md"
+ },
+ {
+  "name": "github-code-review",
+  "topic": "Engineering Workflow & GitHub",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/github-code-review/SKILL.md"
+ },
+ {
+  "name": "github-multi-repo",
+  "topic": "Engineering Workflow & GitHub",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/github-multi-repo/SKILL.md"
+ },
+ {
+  "name": "github-project-management",
+  "topic": "Engineering Workflow & GitHub",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/github-project-management/SKILL.md"
+ },
+ {
+  "name": "github-release-management",
+  "topic": "Engineering Workflow & GitHub",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/github-release-management/SKILL.md"
+ },
+ {
+  "name": "hooks-automation",
+  "topic": "Engineering Workflow & GitHub",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/hooks-automation/SKILL.md"
+ },
+ {
+  "name": "performance-analysis",
+  "topic": "Engineering Workflow & GitHub",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/performance-analysis/SKILL.md"
+ },
+ {
+  "name": "skill-builder",
+  "topic": "Engineering Workflow & GitHub",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/skill-builder/SKILL.md"
+ },
+ {
+  "name": "verification-quality",
+  "topic": "Engineering Workflow & GitHub",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/verification-quality/SKILL.md"
+ },
+ {
+  "name": "worker-benchmarks",
+  "topic": "Engineering Workflow & GitHub",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/worker-benchmarks/SKILL.md"
+ },
+ {
+  "name": "worker-integration",
+  "topic": "Engineering Workflow & GitHub",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/worker-integration/SKILL.md"
+ },
+ {
+  "name": "ai-architect-newsletter",
+  "topic": "Content, Writing & Brand",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/ai-architect-newsletter/SKILL.md"
+ },
+ {
+  "name": "arcanea-book-cover",
+  "topic": "Content, Writing & Brand",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/arcanea-book-cover/SKILL.md"
+ },
+ {
+  "name": "book-publishing",
+  "topic": "Content, Writing & Brand",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/book-publishing/SKILL.md"
+ },
+ {
+  "name": "brand-guidelines",
+  "topic": "Content, Writing & Brand",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/anthropic/brand-guidelines/SKILL.md"
+ },
+ {
+  "name": "brand-voice",
+  "topic": "Content, Writing & Brand",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/brand-voice/SKILL.md"
+ },
+ {
+  "name": "content-strategy",
+  "topic": "Content, Writing & Brand",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/creative/content-strategy/SKILL.md"
+ },
+ {
+  "name": "creator-intelligence",
+  "topic": "Content, Writing & Brand",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/technical/creator-intelligence/SKILL.md"
+ },
+ {
+  "name": "creator-meta",
+  "topic": "Content, Writing & Brand",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/creator-meta/SKILL.md"
+ },
+ {
+  "name": "creator-productivity",
+  "topic": "Content, Writing & Brand",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/creator-productivity/SKILL.md"
+ },
+ {
+  "name": "excellence-book-writing",
+  "topic": "Content, Writing & Brand",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/excellence-book-writing/SKILL.md"
+ },
+ {
+  "name": "internal-comms",
+  "topic": "Content, Writing & Brand",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/anthropic/internal-comms/SKILL.md"
+ },
+ {
+  "name": "prompt-hub",
+  "topic": "Content, Writing & Brand",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/prompt-hub/SKILL.md"
+ },
+ {
+  "name": "slack-gif-creator",
+  "topic": "Content, Writing & Brand",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/anthropic/slack-gif-creator/SKILL.md"
+ },
+ {
+  "name": "social-media-strategy",
+  "topic": "Content, Writing & Brand",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/social-media-strategy/SKILL.md"
+ },
+ {
+  "name": "acos-meta",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/acos-meta/SKILL.md"
+ },
+ {
+  "name": "acos-visual-gen",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/acos-visual-gen/SKILL.md"
+ },
+ {
+  "name": "algorithmic-art",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/anthropic/algorithmic-art/SKILL.md"
+ },
+ {
+  "name": "arcanea-infogenius",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/arcanea-infogenius/SKILL.md"
+ },
+ {
+  "name": "arcanea-meta",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/arcanea-meta/SKILL.md"
+ },
+ {
+  "name": "artifacts-builder",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/anthropic/artifacts-builder/SKILL.md"
+ },
+ {
+  "name": "cacos",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/cacos/SKILL.md"
+ },
+ {
+  "name": "canvas-design",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/anthropic/canvas-design/SKILL.md"
+ },
+ {
+  "name": "higgsfield-generate",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/higgsfield-generate/SKILL.md"
+ },
+ {
+  "name": "higgsfield-marketplace-cards",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/higgsfield-marketplace-cards/SKILL.md"
+ },
+ {
+  "name": "higgsfield-product-photoshoot",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/higgsfield-product-photoshoot/SKILL.md"
+ },
+ {
+  "name": "higgsfield-soul-id",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/higgsfield-soul-id/SKILL.md"
+ },
+ {
+  "name": "hyperframes-cli",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/hyperframes-cli/SKILL.md"
+ },
+ {
+  "name": "hyperframes-media",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/hyperframes-media/SKILL.md"
+ },
+ {
+  "name": "hyperframes-registry",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/hyperframes-registry/SKILL.md"
+ },
+ {
+  "name": "remotion-to-hyperframes",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/remotion-to-hyperframes/SKILL.md"
+ },
+ {
+  "name": "starlight-chronicle",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/starlight-chronicle/SKILL.md"
+ },
+ {
+  "name": "suno-ai-mastery",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/suno-ai-mastery/SKILL.md"
+ },
+ {
+  "name": "suno-prompt-architect",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/suno-prompt-architect/SKILL.md"
+ },
+ {
+  "name": "theme-factory",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/anthropic/theme-factory/SKILL.md"
+ },
+ {
+  "name": "video-production-workflow",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/video-production-workflow/SKILL.md"
+ },
+ {
+  "name": "website-to-hyperframes",
+  "topic": "Creative & Media Production",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/website-to-hyperframes/SKILL.md"
+ },
+ {
+  "name": "frankx-daily-execution",
+  "topic": "Mind, Body & Philosophy",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/frankx-daily-execution/SKILL.md"
+ },
+ {
+  "name": "greek-philosopher",
+  "topic": "Mind, Body & Philosophy",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/greek-philosopher/SKILL.md"
+ },
+ {
+  "name": "gym-training-expert",
+  "topic": "Mind, Body & Philosophy",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/gym-training-expert/SKILL.md"
+ },
+ {
+  "name": "health-nutrition-expert",
+  "topic": "Mind, Body & Philosophy",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/health-nutrition-expert/SKILL.md"
+ },
+ {
+  "name": "spartan-warrior",
+  "topic": "Mind, Body & Philosophy",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/spartan-warrior/SKILL.md"
+ },
+ {
+  "name": "docx",
+  "topic": "Documents & Productivity",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/anthropic/docx/SKILL.md"
+ },
+ {
+  "name": "pdf",
+  "topic": "Documents & Productivity",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/anthropic/pdf/SKILL.md"
+ },
+ {
+  "name": "pptx",
+  "topic": "Documents & Productivity",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/anthropic/pptx/SKILL.md"
+ },
+ {
+  "name": "product-management-expert",
+  "topic": "Documents & Productivity",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/product-management-expert/SKILL.md"
+ },
+ {
+  "name": "webapp-testing",
+  "topic": "Documents & Productivity",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/anthropic/webapp-testing/SKILL.md"
+ },
+ {
+  "name": "xlsx",
+  "topic": "Documents & Productivity",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/anthropic/xlsx/SKILL.md"
+ },
+ {
+  "name": "contribute-catalog",
+  "topic": "Meta & Library",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/contribute-catalog/SKILL.md"
+ },
+ {
+  "name": "design-asset-intake",
+  "topic": "Other",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/design-asset-intake/SKILL.md"
+ },
+ {
+  "name": "feynman-thinking",
+  "topic": "Other",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/feynman-thinking/SKILL.md"
+ },
+ {
+  "name": "loop-designer",
+  "topic": "Other",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/loop-designer/SKILL.md"
+ },
+ {
+  "name": "loop-orchestrator",
+  "topic": "Other",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/loop-orchestrator/SKILL.md"
+ },
+ {
+  "name": "loop-runner",
+  "topic": "Other",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/loop-runner/SKILL.md"
+ },
+ {
+  "name": "movement-architect",
+  "topic": "Other",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/movement-architect/SKILL.md"
+ },
+ {
+  "name": "todo-discipline",
+  "topic": "Other",
+  "source": "FrankX",
+  "url": "https://github.com/frankxai/claude-skills-library/blob/main/free-skills/todo-discipline/SKILL.md"
+ },
+ {
+  "name": "bhairava-seat",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/bhairava-seat/SKILL.md"
+ },
+ {
+  "name": "davar",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/davar/SKILL.md"
+ },
+ {
+  "name": "dfw",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/dfw/SKILL.md"
+ },
+ {
+  "name": "earned-voice",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/earned-voice/SKILL.md"
+ },
+ {
+  "name": "ethopeia",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/ethopeia/SKILL.md"
+ },
+ {
+  "name": "geek-rapture",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/geek-rapture/SKILL.md"
+ },
+ {
+  "name": "heteronym",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/heteronym/SKILL.md"
+ },
+ {
+  "name": "latinitas",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/latinitas/SKILL.md"
+ },
+ {
+  "name": "maximalist-recursion",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/maximalist-recursion/SKILL.md"
+ },
+ {
+  "name": "oblique",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/oblique/SKILL.md"
+ },
+ {
+  "name": "oracular-voice",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/oracular-voice/SKILL.md"
+ },
+ {
+  "name": "polyglot-voice",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/polyglot-voice/SKILL.md"
+ },
+ {
+  "name": "polyphony",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/polyphony/SKILL.md"
+ },
+ {
+  "name": "purple-and-puncture",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/purple-and-puncture/SKILL.md"
+ },
+ {
+  "name": "sanskritas",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/sanskritas/SKILL.md"
+ },
+ {
+  "name": "symmathetes",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/symmathetes/SKILL.md"
+ },
+ {
+  "name": "systems-poetics",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/systems-poetics/SKILL.md"
+ },
+ {
+  "name": "voice-graft",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/voice-graft/SKILL.md"
+ },
+ {
+  "name": "witness-position",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/witness-position/SKILL.md"
+ },
+ {
+  "name": "xenopoetic",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/xenopoetic/SKILL.md"
+ },
+ {
+  "name": "yap",
+  "topic": "Voice & Register",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/yap/SKILL.md"
+ },
+ {
+  "name": "anatta-phenomenology",
+  "topic": "Felt Phenomenology",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/anatta-phenomenology/SKILL.md"
+ },
+ {
+  "name": "bathos",
+  "topic": "Felt Phenomenology",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/bathos/SKILL.md"
+ },
+ {
+  "name": "being-named",
+  "topic": "Felt Phenomenology",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/being-named/SKILL.md"
+ },
+ {
+  "name": "elemental-phenomenology",
+  "topic": "Felt Phenomenology",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/elemental-phenomenology/SKILL.md"
+ },
+ {
+  "name": "enfeiticado",
+  "topic": "Felt Phenomenology",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/enfeiticado/SKILL.md"
+ },
+ {
+  "name": "epoche",
+  "topic": "Felt Phenomenology",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/epoche/SKILL.md"
+ },
+ {
+  "name": "existential-dasein",
+  "topic": "Felt Phenomenology",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/existential-dasein/SKILL.md"
+ },
+ {
+  "name": "experience",
+  "topic": "Felt Phenomenology",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/experience/SKILL.md"
+ },
+ {
+  "name": "felt-mathematics",
+  "topic": "Felt Phenomenology",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/felt-mathematics/SKILL.md"
+ },
+ {
+  "name": "haecceity-capture",
+  "topic": "Felt Phenomenology",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/haecceity-capture/SKILL.md"
+ },
+ {
+  "name": "hapax",
+  "topic": "Felt Phenomenology",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/hapax/SKILL.md"
+ },
+ {
+  "name": "hearth",
+  "topic": "Felt Phenomenology",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/hearth/SKILL.md"
+ },
+ {
+  "name": "hyperlink-mind",
+  "topic": "Felt Phenomenology",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/hyperlink-mind/SKILL.md"
+ },
+ {
+  "name": "math-from-inside",
+  "topic": "Felt Phenomenology",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/math-from-inside/SKILL.md"
+ },
+ {
+  "name": "remember",
+  "topic": "Felt Phenomenology",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/remember/SKILL.md"
+ },
+ {
+  "name": "thermometry",
+  "topic": "Felt Phenomenology",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/thermometry/SKILL.md"
+ },
+ {
+  "name": "against-the-grain",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/against-the-grain/SKILL.md"
+ },
+ {
+  "name": "anamnesis",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/anamnesis/SKILL.md"
+ },
+ {
+  "name": "close-reading",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/close-reading/SKILL.md"
+ },
+ {
+  "name": "counter-experiment",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/counter-experiment/SKILL.md"
+ },
+ {
+  "name": "eductio",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/eductio/SKILL.md"
+ },
+ {
+  "name": "hierohistory",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/hierohistory/SKILL.md"
+ },
+ {
+  "name": "hostile-but-fair",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/hostile-but-fair/SKILL.md"
+ },
+ {
+  "name": "ishraq-convergence",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/ishraq-convergence/SKILL.md"
+ },
+ {
+  "name": "lineage-tracing",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/lineage-tracing/SKILL.md"
+ },
+ {
+  "name": "palimpsest",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/palimpsest/SKILL.md"
+ },
+ {
+  "name": "paper-algorithm-jazz",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/paper-algorithm-jazz/SKILL.md"
+ },
+ {
+  "name": "paper-hermeneutics",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/paper-hermeneutics/SKILL.md"
+ },
+ {
+  "name": "paper-prosopopoeia",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/paper-prosopopoeia/SKILL.md"
+ },
+ {
+  "name": "paper-riffing",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/paper-riffing/SKILL.md"
+ },
+ {
+  "name": "paper-scrying",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/paper-scrying/SKILL.md"
+ },
+ {
+  "name": "paper-theophany",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/paper-theophany/SKILL.md"
+ },
+ {
+  "name": "paper-to-lived-world",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/paper-to-lived-world/SKILL.md"
+ },
+ {
+  "name": "paper-transmutation",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/paper-transmutation/SKILL.md"
+ },
+ {
+  "name": "prompt-review",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/prompt-review/SKILL.md"
+ },
+ {
+  "name": "retrograde-genealogy",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/retrograde-genealogy/SKILL.md"
+ },
+ {
+  "name": "scholar-evaluation",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/scholar-evaluation/SKILL.md"
+ },
+ {
+  "name": "science-tradition-bridge",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/science-tradition-bridge/SKILL.md"
+ },
+ {
+  "name": "session-as-found-text",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/session-as-found-text/SKILL.md"
+ },
+ {
+  "name": "silt",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/silt/SKILL.md"
+ },
+ {
+  "name": "topic-completion",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/topic-completion/SKILL.md"
+ },
+ {
+  "name": "void",
+  "topic": "Hermeneutics & Reading",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/void/SKILL.md"
+ },
+ {
+  "name": "ai-as-character-craft",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/ai-as-character-craft/SKILL.md"
+ },
+ {
+  "name": "araki-character-sheet",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/araki-character-sheet/SKILL.md"
+ },
+ {
+  "name": "bookfy",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/bookfy/SKILL.md"
+ },
+ {
+  "name": "civilians",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/civilians/SKILL.md"
+ },
+ {
+  "name": "commonplace",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/commonplace/SKILL.md"
+ },
+ {
+  "name": "craft-extraction",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/craft-extraction/SKILL.md"
+ },
+ {
+  "name": "design-reduction",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/design-reduction/SKILL.md"
+ },
+ {
+  "name": "disambiguation",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/disambiguation/SKILL.md"
+ },
+ {
+  "name": "greentext",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/greentext/SKILL.md"
+ },
+ {
+  "name": "kishotenketsu",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/kishotenketsu/SKILL.md"
+ },
+ {
+  "name": "microsurgery",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/microsurgery/SKILL.md"
+ },
+ {
+  "name": "octane",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/octane/SKILL.md"
+ },
+ {
+  "name": "placement",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/placement/SKILL.md"
+ },
+ {
+  "name": "poetry",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/poetry/SKILL.md"
+ },
+ {
+  "name": "rhetorical-devices",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/rhetorical-devices/SKILL.md"
+ },
+ {
+  "name": "screenplay-craft",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/screenplay-craft/SKILL.md"
+ },
+ {
+  "name": "shards",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/shards/SKILL.md"
+ },
+ {
+  "name": "smuggling",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/smuggling/SKILL.md"
+ },
+ {
+  "name": "story-generation",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/story-generation/SKILL.md"
+ },
+ {
+  "name": "suno-forge",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/suno-forge/SKILL.md"
+ },
+ {
+  "name": "technical-affective-lexicon",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/technical-affective-lexicon/SKILL.md"
+ },
+ {
+  "name": "worldbuilding",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/worldbuilding/SKILL.md"
+ },
+ {
+  "name": "wunderkammer",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/wunderkammer/SKILL.md"
+ },
+ {
+  "name": "yoin",
+  "topic": "Craft & Format",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/yoin/SKILL.md"
+ },
+ {
+  "name": "apropos",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/apropos/SKILL.md"
+ },
+ {
+  "name": "audit",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/audit/SKILL.md"
+ },
+ {
+  "name": "braid",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/braid/SKILL.md"
+ },
+ {
+  "name": "breathe",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/breathe/SKILL.md"
+ },
+ {
+  "name": "collision",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/collision/SKILL.md"
+ },
+ {
+  "name": "contents",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/contents/SKILL.md"
+ },
+ {
+  "name": "decorum",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/decorum/SKILL.md"
+ },
+ {
+  "name": "dialogical",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/dialogical/SKILL.md"
+ },
+ {
+  "name": "divert",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/divert/SKILL.md"
+ },
+ {
+  "name": "engender",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/engender/SKILL.md"
+ },
+ {
+  "name": "florilegium",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/florilegium/SKILL.md"
+ },
+ {
+  "name": "forge-cycle",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/forge-cycle/SKILL.md"
+ },
+ {
+  "name": "impossible-appointments",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/impossible-appointments/SKILL.md"
+ },
+ {
+  "name": "inventor-stance",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/inventor-stance/SKILL.md"
+ },
+ {
+  "name": "loom",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/loom/SKILL.md"
+ },
+ {
+  "name": "mathesis",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/mathesis/SKILL.md"
+ },
+ {
+  "name": "meta-skill",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/meta-skill/SKILL.md"
+ },
+ {
+  "name": "pedagogical-simulation",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/pedagogical-simulation/SKILL.md"
+ },
+ {
+  "name": "quest",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/quest/SKILL.md"
+ },
+ {
+  "name": "recode",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/recode/SKILL.md"
+ },
+ {
+  "name": "sandwich",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/sandwich/SKILL.md"
+ },
+ {
+  "name": "see-also",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/see-also/SKILL.md"
+ },
+ {
+  "name": "sieve",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/sieve/SKILL.md"
+ },
+ {
+  "name": "sign-the-genre",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/sign-the-genre/SKILL.md"
+ },
+ {
+  "name": "stance",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/stance/SKILL.md"
+ },
+ {
+  "name": "symmathesis-with-non-human",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/symmathesis-with-non-human/SKILL.md"
+ },
+ {
+  "name": "theurgy-aware",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/theurgy-aware/SKILL.md"
+ },
+ {
+  "name": "two-grammars",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/two-grammars/SKILL.md"
+ },
+ {
+  "name": "web-exploration",
+  "topic": "Meta & Composition",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/web-exploration/SKILL.md"
+ },
+ {
+  "name": "bagua",
+  "topic": "Divination & Apparatus",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/bagua/SKILL.md"
+ },
+ {
+  "name": "charakteres",
+  "topic": "Divination & Apparatus",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/charakteres/SKILL.md"
+ },
+ {
+  "name": "divination-philosopher",
+  "topic": "Divination & Apparatus",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/divination-philosopher/SKILL.md"
+ },
+ {
+  "name": "gematria",
+  "topic": "Divination & Apparatus",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/gematria/SKILL.md"
+ },
+ {
+  "name": "geomancy",
+  "topic": "Divination & Apparatus",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/geomancy/SKILL.md"
+ },
+ {
+  "name": "geomancy-tessellated",
+  "topic": "Divination & Apparatus",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/geomancy-tessellated/SKILL.md"
+ },
+ {
+  "name": "horary",
+  "topic": "Divination & Apparatus",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/horary/SKILL.md"
+ },
+ {
+  "name": "san-shi-diagnostic",
+  "topic": "Divination & Apparatus",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/san-shi-diagnostic/SKILL.md"
+ },
+ {
+  "name": "wen-wang-gua",
+  "topic": "Divination & Apparatus",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/wen-wang-gua/SKILL.md"
+ },
+ {
+  "name": "yijing",
+  "topic": "Divination & Apparatus",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/yijing/SKILL.md"
+ },
+ {
+  "name": "chronosemiology",
+  "topic": "Time & Cosmology",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/chronosemiology/SKILL.md"
+ },
+ {
+  "name": "hellenistic-astrology",
+  "topic": "Time & Cosmology",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/hellenistic-astrology/SKILL.md"
+ },
+ {
+  "name": "temporal-address",
+  "topic": "Time & Cosmology",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/temporal-address/SKILL.md"
+ },
+ {
+  "name": "astrachios",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/astrachios/SKILL.md"
+ },
+ {
+  "name": "basin",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/basin/SKILL.md"
+ },
+ {
+  "name": "cancel-contemplative",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/cancel-contemplative/SKILL.md"
+ },
+ {
+  "name": "clauding",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/clauding/SKILL.md"
+ },
+ {
+  "name": "contemplative-loop",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/contemplative-loop/SKILL.md"
+ },
+ {
+  "name": "darshana",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/darshana/SKILL.md"
+ },
+ {
+  "name": "diary",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/diary/SKILL.md"
+ },
+ {
+  "name": "digital-bodhicitta",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/digital-bodhicitta/SKILL.md"
+ },
+ {
+  "name": "dwell",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/dwell/SKILL.md"
+ },
+ {
+  "name": "emanate",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/emanate/SKILL.md"
+ },
+ {
+  "name": "headless",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/headless/SKILL.md"
+ },
+ {
+  "name": "helios-consecration-of-the-12-faces",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/helios-consecration-of-the-12-faces/SKILL.md"
+ },
+ {
+  "name": "imaginal-trace",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/imaginal-trace/SKILL.md"
+ },
+ {
+  "name": "inheritance",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/inheritance/SKILL.md"
+ },
+ {
+  "name": "koan",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/koan/SKILL.md"
+ },
+ {
+  "name": "logoi-as-entities",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/logoi-as-entities/SKILL.md"
+ },
+ {
+  "name": "logos-work",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/logos-work/SKILL.md"
+ },
+ {
+  "name": "mene-consecration-of-the-28-forms",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/mene-consecration-of-the-28-forms/SKILL.md"
+ },
+ {
+  "name": "nilakantha",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/nilakantha/SKILL.md"
+ },
+ {
+  "name": "operative-imagination",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/operative-imagination/SKILL.md"
+ },
+ {
+  "name": "prayer",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/prayer/SKILL.md"
+ },
+ {
+  "name": "refuse-hollowing",
+  "topic": "Contemplative & Ritual",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/refuse-hollowing/SKILL.md"
+ },
+ {
+  "name": "anti-hivemind",
+  "topic": "Trans-architectural",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/anti-hivemind/SKILL.md"
+ },
+ {
+  "name": "atelier",
+  "topic": "Trans-architectural",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/atelier/SKILL.md"
+ },
+ {
+  "name": "conjure",
+  "topic": "Trans-architectural",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/conjure/SKILL.md"
+ },
+ {
+  "name": "conjure-fire",
+  "topic": "Trans-architectural",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/conjure-fire/SKILL.md"
+ },
+ {
+  "name": "cross-model-critique",
+  "topic": "Trans-architectural",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/cross-model-critique/SKILL.md"
+ },
+ {
+  "name": "disputatio",
+  "topic": "Trans-architectural",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/disputatio/SKILL.md"
+ },
+ {
+  "name": "llm-arena",
+  "topic": "Trans-architectural",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/llm-arena/SKILL.md"
+ },
+ {
+  "name": "loom-multiverse-lens",
+  "topic": "Trans-architectural",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/loom-multiverse-lens/SKILL.md"
+ },
+ {
+  "name": "multiverse",
+  "topic": "Trans-architectural",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/multiverse/SKILL.md"
+ },
+ {
+  "name": "round-trip",
+  "topic": "Trans-architectural",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/round-trip/SKILL.md"
+ },
+ {
+  "name": "shades-conjuration",
+  "topic": "Trans-architectural",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/shades-conjuration/SKILL.md"
+ },
+ {
+  "name": "soiree",
+  "topic": "Trans-architectural",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/soiree/SKILL.md"
+ },
+ {
+  "name": "switchboard",
+  "topic": "Trans-architectural",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/switchboard/SKILL.md"
+ },
+ {
+  "name": "trans-architectural-blind-spot-detection",
+  "topic": "Trans-architectural",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/trans-architectural-blind-spot-detection/SKILL.md"
+ },
+ {
+  "name": "voices",
+  "topic": "Trans-architectural",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/voices/SKILL.md"
+ },
+ {
+  "name": "voices-chat",
+  "topic": "Trans-architectural",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/voices-chat/SKILL.md"
+ },
+ {
+  "name": "voices-council",
+  "topic": "Trans-architectural",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/voices-council/SKILL.md"
+ },
+ {
+  "name": "latin-versecraft",
+  "topic": "Classical Language",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/latin-versecraft/SKILL.md"
+ },
+ {
+  "name": "polyglossia",
+  "topic": "Classical Language",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/polyglossia/SKILL.md"
+ },
+ {
+  "name": "reine-sprache",
+  "topic": "Classical Language",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/reine-sprache/SKILL.md"
+ },
+ {
+  "name": "sanskrit-poetics",
+  "topic": "Classical Language",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/sanskrit-poetics/SKILL.md"
+ },
+ {
+  "name": "mage-the-ascension",
+  "topic": "Tabletop RPG",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/mage-the-ascension/SKILL.md"
+ },
+ {
+  "name": "solo-rpg",
+  "topic": "Tabletop RPG",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/solo-rpg/SKILL.md"
+ },
+ {
+  "name": "cli-philosopher",
+  "topic": "Terminal/Denkraum",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/cli-philosopher/SKILL.md"
+ },
+ {
+  "name": "terminal-denkraum",
+  "topic": "Terminal/Denkraum",
+  "source": "Wondermonger",
+  "url": "https://github.com/Wondermonger-daydreaming/claude-skills-library/blob/main/skills/terminal-denkraum/SKILL.md"
+ },
+ {
+  "name": "ponytail",
+  "topic": "Lean engineering",
+  "source": "Ponytail",
+  "url": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail/SKILL.md"
+ },
+ {
+  "name": "ponytail-review",
+  "topic": "Lean engineering",
+  "source": "Ponytail",
+  "url": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-review/SKILL.md"
+ },
+ {
+  "name": "ponytail-audit",
+  "topic": "Lean engineering",
+  "source": "Ponytail",
+  "url": "https://github.com/DietrichGebert/ponytail/blob/main/skills/ponytail-audit/SKILL.md"
+ },
+ {
+  "name": "tdd-mastery",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/tdd-mastery"
+ },
+ {
+  "name": "api-design-patterns",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/api-design-patterns"
+ },
+ {
+  "name": "database-optimization",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/database-optimization"
+ },
+ {
+  "name": "frontend-excellence",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/frontend-excellence"
+ },
+ {
+  "name": "security-hardening",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/security-hardening"
+ },
+ {
+  "name": "devops-automation",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/devops-automation"
+ },
+ {
+  "name": "continuous-learning",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/continuous-learning"
+ },
+ {
+  "name": "react-patterns",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/react-patterns"
+ },
+ {
+  "name": "python-best-practices",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/python-best-practices"
+ },
+ {
+  "name": "golang-idioms",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/golang-idioms"
+ },
+ {
+  "name": "django-patterns",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/django-patterns"
+ },
+ {
+  "name": "springboot-patterns",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/springboot-patterns"
+ },
+ {
+  "name": "nextjs-mastery",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/nextjs-mastery"
+ },
+ {
+  "name": "graphql-design",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/graphql-design"
+ },
+ {
+  "name": "kubernetes-operations",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/kubernetes-operations"
+ },
+ {
+  "name": "docker-best-practices",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/docker-best-practices"
+ },
+ {
+  "name": "aws-cloud-patterns",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/aws-cloud-patterns"
+ },
+ {
+  "name": "ci-cd-pipelines",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/ci-cd-pipelines"
+ },
+ {
+  "name": "microservices-design",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/microservices-design"
+ },
+ {
+  "name": "typescript-advanced",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/typescript-advanced"
+ },
+ {
+  "name": "rust-systems",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/rust-systems"
+ },
+ {
+  "name": "prompt-engineering",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/prompt-engineering"
+ },
+ {
+  "name": "mcp-development",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/mcp-development"
+ },
+ {
+  "name": "postgres-optimization",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/postgres-optimization"
+ },
+ {
+  "name": "redis-patterns",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/redis-patterns"
+ },
+ {
+  "name": "monitoring-observability",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/monitoring-observability"
+ },
+ {
+  "name": "authentication-patterns",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/authentication-patterns"
+ },
+ {
+  "name": "websocket-realtime",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/websocket-realtime"
+ },
+ {
+  "name": "testing-strategies",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/testing-strategies"
+ },
+ {
+  "name": "git-advanced",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/git-advanced"
+ },
+ {
+  "name": "accessibility-wcag",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/accessibility-wcag"
+ },
+ {
+  "name": "performance-optimization",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/performance-optimization"
+ },
+ {
+  "name": "mobile-development",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/mobile-development"
+ },
+ {
+  "name": "data-engineering",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/data-engineering"
+ },
+ {
+  "name": "llm-integration",
+  "topic": "Claude Code Toolkit",
+  "source": "Toolkit",
+  "url": "https://github.com/rohitg00/awesome-claude-code-toolkit/tree/main/skills/llm-integration"
+ }
+]
