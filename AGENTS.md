@@ -45,8 +45,8 @@
 ## Latest handoff
 
 <!-- handoff:begin -->
-- **Done:** Prepared the first Git commit at the Fishing Frontiers project root using the existing origin. LihFolk Git and Source Control for Roblox checklist guided line-ending normalization and ignore rules. Third-party reference packs and Blender autosave backups stay local.
+- **Done:** Published the Fishing Frontiers project to the configured private GitHub repository on main. LihFolk Git and Source Control for Roblox guided LF source normalization and ignore rules for local reference packs and backups.
 - **Files:** .gitignore, .gitattributes, AGENTS.md, ProjectLog/HISTORY.md
-- **Verified:** Confirmed the original empty checkout and its configured origin, and verified the local reference and backup ignore rules. Pending GitHub branch verification.
-- **Next:** Verify publication of main on the configured GitHub remote. For gameplay, implement and test the tropical dock and fixed Clownfish loop first. Void GLB upload to Team Chaos230 and the Studio place save remain pending.
+- **Verified:** GitHub Desktop published the first commit. Local main and origin/main both pointed to 92d6ea2 after the push. Confirmed 162 tracked project files, with imported reference trees and the Blender autosave absent from the commit. Tools/check_project.py passed.
+- **Next:** Save the current Studio place if needed. Confirm consent before uploading Void-Rod.glb to Team Chaos230 or inserting it into Workspace.Rod Gallery. For gameplay, implement and test the tropical dock and fixed Clownfish loop first.
 <!-- handoff:end -->
